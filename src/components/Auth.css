@@ -1,0 +1,22 @@
+.auth-container {
+  width: 300px;
+  margin: 50px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-container input {
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 6px;
+}
+
+.auth-container button {
+  background-color: #44c968;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}

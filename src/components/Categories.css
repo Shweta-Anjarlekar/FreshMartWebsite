@@ -1,0 +1,31 @@
+.categories-container {
+  text-align: center;
+  padding: 20px;
+}
+
+.category-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 20px 0;
+}
+
+.category-links a {
+  text-decoration: none;
+  background: #44c968;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.category-links a:hover {
+  background: #34b05c;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 20px;
+}

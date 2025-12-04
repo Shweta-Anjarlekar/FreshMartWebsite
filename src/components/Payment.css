@@ -1,0 +1,43 @@
+.payment-container {
+  width: 90%;
+  max-width: 400px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.payment-container h2 {
+  margin-bottom: 20px;
+}
+
+.payment-container p {
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.payment-container input {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.payment-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #44c968;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.payment-container button:hover {
+  background-color: #34b05c;
+}
